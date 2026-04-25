@@ -1,0 +1,39 @@
+/* SCAN&GO Admin global overrides */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #12141a !important;
+  color: #e5e7eb !important;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #12141a;
+}
+::-webkit-scrollbar-thumb {
+  background: #2d3143;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+/* Select options for dark theme */
+select option {
+  background: #1a1c23;
+  color: #e5e7eb;
+}
+
+/* Remove default number input arrows */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.3;
+}
